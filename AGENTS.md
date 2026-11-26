@@ -40,4 +40,15 @@ SUBAGENTS 独立子任务可并行就并行。你负责整合与裁决。 简单
 CLEAN 即使清除无用构建，任务。节省出宝贵的存储和内存
 SEARCH 新做一个项目之前，先搜寻一下有没有现成的成熟的方案，不要反复造轮子、
 THINK 在执行之前，想一想我的指令是否是最优解，如果有更好的方案，向我提出
+
+## Memory
+
+What is known from earlier conversations with the user. Follow it unless the user says otherwise now. The project's own instruction files (AGENTS.md and the like) and docs come first: where a memory disagrees with them, follow the project's files and tell the user which memory is out of date. A rule or fact of one project belongs in that project's files; memory keeps what holds for the user across projects. When a memory_search tool is at hand, search it for more before asking the user again, and save what they ask to be remembered with memory_save.
+
+References:
+- 用户本机是 Windows（账户 Jxcz2），Antigravity 2.0 桌面端没有界面语言切换选项，菜单只能保持英文；AI 全局中文规则写在 C:\Users\Jxcz2\.gemini\config\GEMINI.md，只能靠它让 AI 用中文回复。 (why: 用户让助手直接帮忙配置中文，助手随后定位到该路径下的全局规则文件)
+
+When working in C:\Users\Jxcz2\Documents\Codex\2026-11-22\zhen:
+References:
+- Aurora Studio 项目放在 C:\WorkSpace\Aurora Studio。 (why: 用户直接给出了要整理的目录路径)
 <!-- magpie:end -->
